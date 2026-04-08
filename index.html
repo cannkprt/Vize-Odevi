@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolyom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Portfolyom</div>
+            <ul class="menu">
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#egitim">Eğitim & Yetenekler</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+            <button id="temaButonu">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <section id="hakkimda">
+        <div class="profil-karti">
+            <img src="pp.jpeg" alt="Profil Fotoğrafı" id="profil-foto">
+            <h1>Merhaba, Ben <span id="ad-soyad">Kadir Can Kipritci</span></h1>
+            <p id="daktilo-metni"></p>
+            <p class="biyografi">Gümüşhane Üniversitesi'nde Bilgisayar Programcılığı 1. sınıf öğrencisiyim. Yazılım dünyasına yeni adım attım ve web tasarlama alanına kendimi daha yatkın hissediyorum. Bu alanda daha fazla gelişmek en büyük hedefim.</p>
+        </div>
+    </section>
+
+    <section id="egitim">
+        <h2>Eğitim</h2>
+        <div class="egitim-icerik">
+            <div class="okul-bilgisi">
+                <h3>Eğitim Durumu</h3>
+                <p><strong>Bölüm:</strong> Bilgisayar Programcılığı</p>
+                <p><strong>Sınıf:</strong> 1.Sınıf 2.Dönem</p>
+                <p><strong>Alınan Dersler:</strong> İnternet Programcılığı-1, Grafik ve Tasarım, Görsel programlama, Mesleki matematik, Türk Dili, İnkılap tarihi, Veri tabanı.</p>
+            </div>
+    
+    </section>
+
+    <section id="projeler">
+        <h2>Proje Galerisi</h2>
+        <div class="filtre-butonlari">
+            <button class="filtre-btn aktif" onclick="projeleriFiltrele('hepsi')">Tümü</button>
+            <button class="filtre-btn" onclick="projeleriFiltrele('web')">Web Projeleri</button>
+            <button class="filtre-btn" onclick="projeleriFiltrele('tasarim')">Tasarımlar</button>
+        </div>
+        <div class="proje-konteyner" id="projeAlani">
+        </div>
+    </section>
+
+    <section id="iletisim">
+        <h2>İletişim</h2>
+        <p>Benimle iletişime geçmek veya kodlarımı incelemek isterseniz:</p>
+        <div class="sosyal-medya">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cankprt@gmail.com" class="iletisim-link">E-Posta Gönder</a>
+            <a href="https://github.com/cannkprt" target="_blank" class="iletisim-link">GitHub Profilim</a>
+        </div>
+    </section>
+
+    <footer>
+        <p> 2026 Tüm Hakları Saklıdır. HTML, CSS ve JS ile yapılmıştır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

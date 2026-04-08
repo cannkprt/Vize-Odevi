@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e0eafc;
+    color: #333;
+}
+
+body.karanlik-mod {
+    background-color: #222;
+    color: #eee;
+}
+body.karanlik-mod header, 
+body.karanlik-mod section, 
+body.karanlik-mod .proje-karti {
+    background-color: #333;
+    border: 1px solid #555;
+}
+body.karanlik-mod .menu a {
+    color: #eee;
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0984e3;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+#temaButonu {
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: #0984e3;
+}
+
+.profil-karti img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #0984e3;
+}
+
+.biyografi {
+    margin-top: 15px;
+}
+
+.egitim-icerik {
+    text-align: left;
+}
+
+.bar-arkaplan {
+    background-color: #ddd;
+    width: 100%;
+    height: 20px;
+    margin-top: 5px;
+}
+
+.bar-dolum {
+    background-color: #0984e3;
+    height: 20px;
+    width: 0%;
+}
+
+.filtre-butonlari {
+    margin-bottom: 20px;
+}
+
+.filtre-btn {
+    background-color: white;
+    border: 2px solid #0984e3;
+    color: #333;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.filtre-btn:hover {
+    background-color: #0984e3;
+    color: white;
+}
+
+.proje-konteyner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.proje-karti {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    text-align: left;
+}
+
+.proje-karti img {
+    width: 100%;
+    height: 150px;
+}
+
+.proje-kategori {
+    background-color: #0984e3;
+    color: white;
+    padding: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.sosyal-medya a {
+    display: inline-block;
+    background-color: #0984e3;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
